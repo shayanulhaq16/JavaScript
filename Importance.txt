@@ -1,4 +1,6 @@
 Goal:not learning javascript but learning concept (also not syntex) that what i can do throgh programming (right now, expecially through JS)
 
+I have learned javascript from sir (Ali Huzaifa (at Hajiyani Sakeena campus)) but i am improving my JS and learning it more deeply.
 
+I'm using node.js not browser
 Founder: Ryan Dahl created Node.js and co-founded Deno.
