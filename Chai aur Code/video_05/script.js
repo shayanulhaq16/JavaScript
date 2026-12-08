@@ -1,4 +1,4 @@
-"use strict"
+// "use strict" i have do it commit temparary
 
 
 

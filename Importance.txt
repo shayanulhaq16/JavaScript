@@ -4,3 +4,7 @@ I have learned javascript from sir (Ali Huzaifa (at Hajiyani Sakeena campus)) bu
 
 I'm using node.js not browser
 Founder: Ryan Dahl created Node.js and co-founded Deno.
+
+
+
+at the end, i will learn typescript again and work on typesscript (industries also use typescript now)
