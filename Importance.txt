@@ -1,0 +1,4 @@
+Goal:not learning javascript but learning concept (also not syntex) that what i can do throgh programming (right now, expecially through JS)
+
+
+Founder: Ryan Dahl created Node.js and co-founded Deno.
