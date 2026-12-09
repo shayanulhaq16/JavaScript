@@ -6,5 +6,5 @@ I'm using node.js not browser
 Founder: Ryan Dahl created Node.js and co-founded Deno.
 
 
-
+first i will do DSA in JS brfore learning TS
 at the end, i will learn typescript again and work on typesscript (industries also use typescript now)
